@@ -20,7 +20,7 @@ With ESPHome set up, the following configuration will work for the device.
 
 The configuration of `ota` depends on personal preference. Enabling `fast_connect` on Wi-Fi has, during testing, shown to improve reliability, but is optional.
 
-```
+```yaml
 esphome:
   name: xiao-75-epaper-panel
   friendly_name: XIAO 7.5" ePaper Panel
