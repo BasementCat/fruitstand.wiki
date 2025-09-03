@@ -52,7 +52,7 @@ online_image:
     url: http://<fruitstand_base_url>/display/render?k=<display_name>&w=800&h=480&cs=1b&ds=static
     format: BMP
     type: BINARY
-    update_interval: 30s
+    update_interval: <update_interval>
     on_download_finished:
       - delay: 0s
       - component.update: main_display
