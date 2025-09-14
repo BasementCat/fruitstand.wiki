@@ -75,3 +75,5 @@ display:
     lambda: |-
       it.image(0, 0, id(dashboard_image), COLOR_OFF, COLOR_ON);
 ```
+
+**Note: This was tested with ESPHome 2025.7.5. Different ESPHome versions might compile slightly differently. If you encounter strange issues, try to downgrade your ESPHome version to 2025.7.5**
