@@ -24,7 +24,10 @@ The configuration of `ota` depends on personal preference. Enabling `fast_connec
 esphome:
   name: xiao-75-epaper-panel
   friendly_name: XIAO 7.5" ePaper Panel
-
+  on_boot: 
+    then:
+      - wait_until: wifi.connected
+      - component.update: dashboard_image
 esp32:
   board: esp32-c3-devkitm-1
   framework:
