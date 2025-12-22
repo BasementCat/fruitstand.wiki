@@ -50,6 +50,12 @@ http_request:
   timeout: 30s
   watchdog_timeout: 60s
 
+# deep_sleep may make debugging harder, but will severely increase battery life, feel free to remove during debugging
+deep_sleep:
+  id: deep_sleep_1
+  run_duration: 30s
+  sleep_duration: <update_interval>
+
 online_image:
   - id: dashboard_image
     url: http://<fruitstand_base_url>/display/render?k=<display_name>&w=800&h=480&cs=1b&ds=static
